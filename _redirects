@@ -1,0 +1,11 @@
+# Legacy Webflow URL → new clean URL redirects
+/index.html      /              301
+/about.html      /about         301
+/services.html   /services      301
+/contact.html    /contact       301
+/blog.html       /blog          301
+
+# Bare-www redirects (Netlify handles apex/www automatically once domain is configured)
+
+# Form thank-you page (Netlify auto-renders if missing; placeholder)
+/contact/thank-you   /contact?submitted=true   302
